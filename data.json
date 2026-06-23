@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "updatedAt": "2026-06-23 20:30",
+    "note": "数据来源：企微表格·普宁TEMU/SHEIN/CRM"
+  },
+  "date": {
+    "current": "2026-06-23",
+    "yesterdayLabel": "6/22",
+    "todayLabel": "6/23",
+    "dateLabel": "2026/6/23"
+  },
+  "kpi": {
+    "temuProductCount": { "value": 28064, "change": "+2.2%", "changeDir": "up", "changeNote": "vs 昨日" },
+    "temuNewOnShelf": { "value": null, "change": "", "changeDir": "", "changeNote": "待更新" },
+    "sheinAvgStar": { "value": 4.48, "change": "", "changeDir": "down", "changeNote": "⚠ 低于4.7达标线" },
+    "sheinProductCount": { "value": 176, "change": "", "changeDir": "", "changeNote": "5店合计" },
+    "crmTotal": { "value": 195, "change": "", "changeDir": "", "changeNote": "小红书79% / 抖音16%" },
+    "crmDepositConversion": { "value": 12, "change": "", "changeDir": "up", "changeNote": "转化率 6.2%" }
+  },
+  "temuTrend": {
+    "dates": ["6/22", "6/23"],
+    "stores": [
+      { "name": "1店", "data": [5830, 5830], "color": "#f97316" },
+      { "name": "2店", "data": [3398, 3829], "color": "#fb923c" },
+      { "name": "3店", "data": [2612, 2612], "color": "#fdba74" },
+      { "name": "4店", "data": [5581, 5886], "color": "#fed7aa" },
+      { "name": "5店", "data": [2541, 2542], "color": "#c2410c" },
+      { "name": "6店", "data": [5154, 5153], "color": "#9a3412" },
+      { "name": "7店", "data": [2346, 2212], "color": "#7c2d12" }
+    ]
+  },
+  "temuFunnel": [
+    { "label": "准备链接", "value": 1600, "color": "#f97316" },
+    { "label": "实际准备", "value": 1652, "color": "#fb923c" },
+    { "label": "上架数量", "value": 1590, "color": "#fdba74" },
+    { "label": "核价成功", "value": 1448, "color": "#fed7aa" },
+    { "label": "上新前台", "value": 1078, "color": "#c2410c" }
+  ],
+  "sheinHealth": [
+    {
+      "store": "青柠",
+      "aRate": 21.00, "cdRate": 0.00, "newBad": 9.09, "allBad": 3.55,
+      "quality": 83.84, "prepPick": 100, "urgentPick": 100, "star": 4.60,
+      "pushCount": 2, "onlineCount": 49, "appealCount": "—"
+    },
+    {
+      "store": "汇特美",
+      "aRate": 19.84, "cdRate": 6.24, "newBad": 33.33, "allBad": 4.00,
+      "quality": 88.06, "prepPick": 90.05, "urgentPick": 100, "star": 4.50,
+      "pushCount": 0, "onlineCount": 48, "appealCount": "—"
+    },
+    {
+      "store": "高新",
+      "aRate": 26.37, "cdRate": 2.95, "newBad": 0.00, "allBad": 3.96,
+      "quality": 96.83, "prepPick": 93.69, "urgentPick": 100, "star": 4.80,
+      "pushCount": 0, "onlineCount": 24, "appealCount": "—"
+    },
+    {
+      "store": "铠达",
+      "aRate": 28.82, "cdRate": 22.70, "newBad": 50.00, "allBad": 6.86,
+      "quality": 87.71, "prepPick": 91.71, "urgentPick": 100, "star": 4.00,
+      "pushCount": 0, "onlineCount": 25, "appealCount": "—"
+    },
+    {
+      "store": "才嘉",
+      "aRate": 18.38, "cdRate": 8.45, "newBad": 7.69, "allBad": 4.17,
+      "quality": 77.14, "prepPick": 100, "urgentPick": 100, "star": 4.50,
+      "pushCount": 0, "onlineCount": 30, "appealCount": "—"
+    }
+  ],
+  "sheinStarThreshold": { "min": 3.5, "max": 5 },
+  "crmFunnel": {
+    "total": 195, "totalColor": "#22d3ee",
+    "contacted": 77, "contactedColor": "#60a5fa",
+    "pending": 21, "pendingColor": "#f59e0b",
+    "deposit": 12, "depositColor": "#10b981",
+    "cooperated": null, "cooperatedColor": "#22d3ee",
+    "notCooperated": 28, "notCooperatedColor": "#ef4444"
+  },
+  "crmChannel": {
+    "total": 195,
+    "channels": [
+      { "name": "小红书", "value": 154, "color": "#ec4899" },
+      { "name": "抖音", "value": 32, "color": "#f97316" },
+      { "name": "视频号", "value": 8, "color": "#60a5fa" },
+      { "name": "其他", "value": 1, "color": "#64748b" }
+    ]
+  },
+  "sheinAbnormalThresholds": {
+    "aRate": { "label": "A品占比", "value": 20, "direction": "lt", "suffix": "%", "rule": "A品 < 20% 标红" },
+    "cdRate": { "label": "C和D", "value": 5, "direction": "gt", "suffix": "%", "rule": "CD > 5% 标红" },
+    "newBad": { "label": "新品差评率", "value": 5, "direction": "gt", "suffix": "%", "rule": "新品差评 > 5% 标红" },
+    "allBad": { "label": "整体差评率", "value": 5, "direction": "gt", "suffix": "%", "rule": "整体差评 > 5% 标红" },
+    "quality": { "label": "质检", "value": 80, "direction": "lt", "suffix": "%", "rule": "质检 < 80% 标红" },
+    "prepPick": { "label": "备货取件及时率", "value": 95, "direction": "lt", "suffix": "%", "rule": "备货取件 < 95% 标红" },
+    "urgentPick": { "label": "急采取件及时率", "value": 95, "direction": "lt", "suffix": "%", "rule": "急取 < 95% 标红" },
+    "star": { "label": "星级", "value": 4.7, "direction": "lt", "suffix": "", "rule": "星级 < 4.7 标红" }
+  }
+}
